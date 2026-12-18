@@ -1,0 +1,30 @@
+{
+    "base": "dark",
+    "colors": {
+        "accent": "#80cbc4",
+        "accent_border": "#5aa39b",
+        "accent_disabled": "#35514f",
+        "accent_hover": "#4a8f88",
+        "accent_soft": "#2c4443",
+        "accent_strong": "#3a7d76",
+        "badge_text": "#80cbc4",
+        "border": "#37474f",
+        "focus": "#82aaff",
+        "muted": "#b0bec5",
+        "page": "#263238",
+        "selection": "#314549",
+        "subtle": "#78909c",
+        "surface": "#1e272c",
+        "surface_alt": "#2c3b41",
+        "text": "#eeffff",
+        "title": "#eeffff",
+        "topbar": "#1e272c",
+        "topbar_border": "#37474f",
+        "topbar_brand": "#263238",
+        "topbar_field": "#37474f",
+        "topbar_selection": "#314549",
+        "topbar_text": "#b0bec5",
+        "track": "#37474f"
+    },
+    "name": "Material"
+}

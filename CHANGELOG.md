@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- The Material theme, a dark one with a blue-gray page and a teal accent by @danilogco
+
 ## [1.3.0] - 2026-11-25
 
 ### Changed

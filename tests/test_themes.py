@@ -17,6 +17,7 @@ def test_the_package_has_the_themes_of_the_app_that_are_not_light_and_dark() -> 
         "light-modern",
         "macos-dark",
         "macos-light",
+        "material",
         "midnight",
         "monokai",
         "quiet-light",

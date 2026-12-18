@@ -17,7 +17,7 @@ and nothing else of the app. KubeScope installs it on the first run, and you can
 
 ## The themes
 
-Thirteen themes, eight dark and five light, each with the colors of its page, its text and its accent:
+Fourteen themes, nine dark and five light, each with the colors of its page, its text and its accent:
 
 | Theme | Base | Page | Text | Accent |
 | ----- | ---- | ---- | ---- | ------ |
@@ -27,6 +27,7 @@ Thirteen themes, eight dark and five light, each with the colors of its page, it
 | Light Modern | light | ![#ffffff](https://img.shields.io/badge/-ffffff-ffffff.svg?style=flat-square) `#ffffff` | ![#3b3b3b](https://img.shields.io/badge/-3b3b3b-3b3b3b.svg?style=flat-square) `#3b3b3b` | ![#005fb8](https://img.shields.io/badge/-005fb8-005fb8.svg?style=flat-square) `#005fb8` |
 | macOS Dark | dark | ![#1e1e1e](https://img.shields.io/badge/-1e1e1e-1e1e1e.svg?style=flat-square) `#1e1e1e` | ![#f5f5f7](https://img.shields.io/badge/-f5f5f7-f5f5f7.svg?style=flat-square) `#f5f5f7` | ![#0a84ff](https://img.shields.io/badge/-0a84ff-0a84ff.svg?style=flat-square) `#0a84ff` |
 | macOS Light | light | ![#f5f5f7](https://img.shields.io/badge/-f5f5f7-f5f5f7.svg?style=flat-square) `#f5f5f7` | ![#1d1d1f](https://img.shields.io/badge/-1d1d1f-1d1d1f.svg?style=flat-square) `#1d1d1f` | ![#007aff](https://img.shields.io/badge/-007aff-007aff.svg?style=flat-square) `#007aff` |
+| Material | dark | ![#263238](https://img.shields.io/badge/-263238-263238.svg?style=flat-square) `#263238` | ![#eeffff](https://img.shields.io/badge/-eeffff-eeffff.svg?style=flat-square) `#eeffff` | ![#80cbc4](https://img.shields.io/badge/-80cbc4-80cbc4.svg?style=flat-square) `#80cbc4` |
 | Midnight | dark | ![#0b0f14](https://img.shields.io/badge/-0b0f14-0b0f14.svg?style=flat-square) `#0b0f14` | ![#e6e9ee](https://img.shields.io/badge/-e6e9ee-e6e9ee.svg?style=flat-square) `#e6e9ee` | ![#7aa2f7](https://img.shields.io/badge/-7aa2f7-7aa2f7.svg?style=flat-square) `#7aa2f7` |
 | Monokai | dark | ![#272822](https://img.shields.io/badge/-272822-272822.svg?style=flat-square) `#272822` | ![#f8f8f2](https://img.shields.io/badge/-f8f8f2-f8f8f2.svg?style=flat-square) `#f8f8f2` | ![#a6e22e](https://img.shields.io/badge/-a6e22e-a6e22e.svg?style=flat-square) `#a6e22e` |
 | Quiet Light | light | ![#f5f5f5](https://img.shields.io/badge/-f5f5f5-f5f5f5.svg?style=flat-square) `#f5f5f5` | ![#333333](https://img.shields.io/badge/-333333-333333.svg?style=flat-square) `#333333` | ![#6a4a9c](https://img.shields.io/badge/-6a4a9c-6a4a9c.svg?style=flat-square) `#6a4a9c` |
